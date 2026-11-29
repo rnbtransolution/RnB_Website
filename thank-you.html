@@ -3,24 +3,27 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<meta name="theme-color" content="#162623" />
+<meta name="theme-color" content="#083D2C" />
 <meta name="robots" content="noindex" />
 <title>ขอบคุณสำหรับการติดต่อ | R&B Transolution</title>
+<link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/brand/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@200;300;400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300&family=Noto+Serif+Thai:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root {
-    --ink: #162623;
-    --teal: #295255;
-    --teal-hover: #1e3f42;
-    --teal-soft: #577877;
-    --sage: #a8c6c1;
-    --mist: #f0f5f7;
-    --mist-deep: #e4ecee;
-    --muted: #4f6a67;
-    --line: rgba(22, 38, 35, 0.1);
-    --display: 'Newsreader', 'Noto Serif Thai', Georgia, serif;
+    --ink: #083D2C;
+    --teal: #0E5A41;
+    --teal-hover: #083D2C;
+    --teal-soft: #6E9689;
+    --sage: #A9C2BA;
+    --mist: #FAF8F4;
+    --mist-deep: #EEF3F1;
+    --muted: #33443F;
+    --line: rgba(17, 34, 29, 0.1);
+    --display: 'Plus Jakarta Sans', 'Anuphan', sans-serif;
     --body: 'Anuphan', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   }
 
@@ -44,9 +47,9 @@
     position: relative;
     width: 100%;
     max-width: 620px;
-    background: linear-gradient(180deg, #f7fafb 0%, var(--mist) 100%);
+    background: var(--mist);
     border: 1px solid rgba(255, 255, 255, 0.45);
-    border-radius: 30px;
+    border-radius: 12px;
     padding: 52px 48px 44px;
     text-align: center;
   }
@@ -72,7 +75,7 @@
   .mark {
     width: 54px;
     height: 54px;
-    border: 1px solid rgba(41, 82, 85, 0.25);
+    border: 1px solid rgba(14, 90, 65, 0.25);
     border-radius: 50%;
     display: flex;
     align-items: center;
@@ -85,7 +88,7 @@
   h1 {
     font-family: var(--display);
     font-size: clamp(26px, 4.6vw, 36px);
-    font-weight: 400;
+    font-weight: 600;
     letter-spacing: -0.02em;
     line-height: 1.4;
     color: var(--ink);
@@ -129,7 +132,7 @@
     transition: background 260ms cubic-bezier(0.4, 0, 0.2, 1), border-color 260ms, color 260ms;
   }
   .btn svg { width: 15px; height: 15px; stroke-width: 1.5; }
-  .btn:hover { background: #ffffff; border-color: rgba(22, 38, 35, 0.2); }
+  .btn:hover { background: #ffffff; border-color: rgba(17, 34, 29, 0.2); }
 
   .btn-primary {
     background: var(--teal);
@@ -153,7 +156,7 @@
     font-size: 12.5px;
     color: var(--teal);
     text-decoration: none;
-    border-bottom: 1px solid rgba(41, 82, 85, 0.35);
+    border-bottom: 1px solid rgba(14, 90, 65, 0.35);
     padding-bottom: 3px;
   }
   .back:hover { color: var(--ink); border-color: var(--ink); }
@@ -166,13 +169,13 @@
     font-size: 9px;
     letter-spacing: 0.28em;
     text-transform: uppercase;
-    color: rgba(234, 241, 241, 0.45);
+    color: rgba(250, 248, 244, 0.45);
   }
   .foot::before, .foot::after {
     content: "";
     width: 40px;
     height: 1px;
-    background: rgba(234, 241, 241, 0.2);
+    background: rgba(250, 248, 244, 0.2);
   }
 
   @media (max-width: 560px) {
@@ -181,20 +184,33 @@
     .actions { flex-direction: column; }
     .btn { justify-content: center; }
   }
+
+/* Brand CI v1.0 (Nov 2026): Keystone logo, Brick Orange accent */
+:root { --color-orange: #C85028; --color-orange-hover: #A9431F; --color-ember: #E06036; }
+.btn-primary-editorial { background: var(--color-orange) !important; color: #fff !important; }
+.btn-primary-editorial:hover { background: var(--color-orange-hover) !important; }
+.nav-btn { background: var(--color-orange) !important; color: #fff !important; border-color: var(--color-orange) !important; }
+.nav-btn:hover { background: var(--color-orange-hover) !important; }
+.hero-h1 em, h1 em, h2 em { font-style: normal; color: var(--color-orange); }
+.brand-logo { display: block; height: 52px; width: auto; margin-left: -8px; }
+.footer-logo { display: block; align-self: flex-start; height: 56px; width: auto; margin: 0 0 4px -9px; }
+.form-submit-btn { background: var(--color-orange) !important; border-color: var(--color-orange) !important; }
+.form-submit-btn:hover { background: var(--color-orange-hover) !important; }
+@media (max-width: 640px) { .brand-logo { height: 36px; } }
+.th-nw { white-space: nowrap; }
 </style>
 </head>
 <body>
 
 <main class="shell">
-  <div class="brand">R&amp;B <span>Transolution</span></div>
-  <div class="brand-sub">Hospitality Consulting</div>
+  <img src="assets/brand/rb-logo-horizontal.svg" alt="R&amp;B Transolution" width="196" height="56" style="display:block;height:56px;width:auto;margin:0 auto 4px">
 
   <div class="mark" aria-hidden="true">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
   </div>
 
   <h1>ขอบคุณสำหรับการติดต่อกับเรา</h1>
-  <p>เราได้รับข้อมูลของคุณเรียบร้อยแล้ว ทีมที่ปรึกษาของเราจะติดต่อกลับภายใน 24 ชั่วโมง</p>
+  <p>เราได้รับข้อมูลของคุณเรียบร้อยแล้ว ทีม<span class="th-nw">ที่ปรึกษา</span>ของเราจะติดต่อกลับภายใน 24 ชั่วโมง</p>
 
   <div class="divider"></div>
 

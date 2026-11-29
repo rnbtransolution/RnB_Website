@@ -4,11 +4,14 @@
 <meta charset="utf-8"/>
 <meta name="description" content="R&B Transolution – ที่ปรึกษาธุรกิจบริการระดับมืออาชีพ ยกระดับและพลิกโฉมธุรกิจการบริการ (Hospitality) ด้วยกลยุทธ์และมาตรฐาน SOP ที่สร้างผลลัพธ์อย่างเป็นรูปธรรม"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
-<meta name="theme-color" content="#162623"/>
+<meta name="theme-color" content="#083D2C"/>
 <title>R&B Transolution — Create Beyond Standard | Hospitality Consulting</title>
+<link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/brand/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@200;300;400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&family=Noto+Serif+Thai:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <script>
 // Clean URL Normalization (Strips .html, index.html, and hashtags from browser address bar)
@@ -54,61 +57,62 @@
 /* ─── SOFT NEUTRALS · R&B TRANSOLUTION DESIGN SYSTEM ─── */
 :root {
   /* Core palette — deep teal, mist, ink */
-  --color-ink: #162623;
-  --color-ink-soft: #1e3330;
-  --color-teal: #295255;
-  --color-teal-hover: #1e3f42;
-  --color-teal-soft: #577877;
-  --color-sage: #a8c6c1;
-  --color-mist: #f0f5f7;
-  --color-mist-deep: #e4ecee;
+  --color-ink: #083D2C;
+  --color-ink-soft: #0E5A41;
+  --color-teal: #0E5A41;
+  --color-teal-hover: #083D2C;
+  --color-teal-soft: #6E9689;
+  --color-sage: #A9C2BA;
+  --color-mist: #FAF8F4;
+  --color-mist-deep: #EEF3F1;
   --color-white: #ffffff;
 
   /* Text */
-  --color-text-primary: #162623;
-  --color-text-secondary: #4f6a67;
-  --color-text-tertiary: #86a09c;
-  --color-text-light: #eaf1f1;
+  --color-text-primary: #11221D;
+  --color-text-secondary: #33443F;
+  --color-text-tertiary: #6B7D77;
+  --color-text-light: #FAF8F4;
 
   /* Aliases kept for legacy inline styles */
   --color-bg-white: #ffffff;
-  --color-bg-warm: #f0f5f7;
-  --color-bg-gray: #f0f5f7;
-  --color-bg-dark: #162623;
-  --color-surface-dark: #162623;
+  --color-bg-warm: #FAF8F4;
+  --color-bg-gray: #FAF8F4;
+  --color-bg-dark: #083D2C;
+  --color-surface-dark: #083D2C;
   --color-surface-card: #ffffff;
 
-  --color-accent-master: #295255;
-  --color-accent-master-hover: #1e3f42;
-  --color-accent-master-light: rgba(41, 82, 85, 0.07);
-  --color-accent-master-soft: rgba(41, 82, 85, 0.04);
+  --color-accent-master: #0E5A41;
+  --color-accent-master-hover: #083D2C;
+  --color-accent-master-light: rgba(14, 90, 65, 0.07);
+  --color-accent-master-soft: rgba(14, 90, 65, 0.04);
 
   /* Sage replaces the old champagne accent */
-  --color-accent-gold: #a8c6c1;
-  --color-accent-gold-dark: #577877;
-  --color-accent-gold-light: rgba(87, 120, 119, 0.12);
+  --color-accent-gold: #A9C2BA;
+  --color-accent-gold-dark: #6E9689;
+  --color-accent-gold-light: rgba(110, 150, 137, 0.12);
 
   /* Hairlines */
-  --color-border-light: rgba(22, 38, 35, 0.1);
-  --color-border-subtle: rgba(22, 38, 35, 0.05);
-  --color-border-medium: rgba(22, 38, 35, 0.18);
-  --color-border-gold: rgba(87, 120, 119, 0.32);
-  --color-border-dark: rgba(234, 241, 241, 0.16);
+  --color-border-light: rgba(17, 34, 29, 0.1);
+  --color-border-subtle: rgba(17, 34, 29, 0.05);
+  --color-border-medium: rgba(17, 34, 29, 0.18);
+  --color-border-gold: rgba(110, 150, 137, 0.32);
+  --color-border-dark: rgba(250, 248, 244, 0.16);
 
   /* Type */
-  --font-display: 'Newsreader', 'Noto Serif Thai', 'Anuphan', Georgia, serif;
+  --font-display: 'Plus Jakarta Sans', 'Anuphan', sans-serif;
   --font-heading: var(--font-display);
+  font-weight: 600;
   --font-editorial: var(--font-display);
   --font-meta: 'Anuphan', sans-serif;
   --font-body: 'Anuphan', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 
   /* Radii */
-  --radius-xs: 10px;
-  --radius-sm: 14px;
-  --radius-md: 18px;
-  --radius-lg: 24px;
-  --radius-xl: 30px;
-  --radius-pill: 999px;
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 10px;
+  --radius-xl: 12px;
+  --radius-pill: 4px;
 
   /* Motion */
   --ease-fluid: cubic-bezier(0.4, 0, 0.2, 1);
@@ -148,7 +152,7 @@ body {
 
 h1, h2, h3, h4, h5, h6, .hero-h1, .section-title, .bento-title, .strength-title, .service-item-title {
   font-family: var(--font-display);
-  font-weight: 400;
+  font-weight: 600;
   word-break: keep-all;
   text-wrap: balance;
   overflow-wrap: break-word;
@@ -176,7 +180,7 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
   font-size: 10px;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: rgba(234, 241, 241, 0.6);
+  color: rgba(250, 248, 244, 0.6);
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -201,7 +205,7 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
 }
 
 .top-utility-right a {
-  color: rgba(234, 241, 241, 0.62);
+  color: rgba(250, 248, 244, 0.62);
   text-decoration: none;
   transition: color var(--duration-fast) var(--ease-fluid);
 }
@@ -221,7 +225,7 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
   left: 0;
   width: 100%;
   z-index: 9999;
-  background: rgba(22, 38, 35, 0.94);
+  background: rgba(17, 34, 29, 0.94);
   backdrop-filter: saturate(180%) blur(18px);
   -webkit-backdrop-filter: saturate(180%) blur(18px);
   border-bottom: 1px solid var(--color-border-dark);
@@ -249,7 +253,7 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
 .nav-brand-title {
   font-family: var(--font-display);
   font-size: 21px;
-  font-weight: 400;
+  font-weight: 600;
   color: #ffffff;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -264,7 +268,7 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
   font-size: 9px;
   letter-spacing: 0.28em;
   text-transform: uppercase;
-  color: rgba(234, 241, 241, 0.5);
+  color: rgba(250, 248, 244, 0.5);
   font-weight: 500;
 }
 
@@ -283,7 +287,7 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
   font-family: var(--font-meta);
   font-size: 11.5px;
   font-weight: 400;
-  color: rgba(234, 241, 241, 0.74);
+  color: rgba(250, 248, 244, 0.74);
   text-decoration: none;
   letter-spacing: 0.1em;
   padding: 9px 14px;
@@ -293,7 +297,7 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
 
 .nav-menu a:hover {
   color: #ffffff;
-  background: rgba(234, 241, 241, 0.08);
+  background: rgba(250, 248, 244, 0.08);
 }
 
 .nav-btn {
@@ -347,7 +351,7 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
   width: 900px;
   height: 900px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(87, 120, 119, 0.5) 0%, rgba(22, 38, 35, 0) 68%);
+  background: radial-gradient(circle, rgba(110, 150, 137, 0.5) 0%, rgba(17, 34, 29, 0) 68%);
   pointer-events: none;
 }
 
@@ -359,7 +363,7 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
   width: 850px;
   height: 850px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(41, 82, 85, 0.55) 0%, rgba(22, 38, 35, 0) 70%);
+  background: radial-gradient(circle, rgba(14, 90, 65, 0.55) 0%, rgba(17, 34, 29, 0) 70%);
   pointer-events: none;
 }
 
@@ -368,7 +372,7 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
   z-index: 2;
   max-width: 1240px;
   margin: 0 auto;
-  background: linear-gradient(180deg, #f7fafb 0%, var(--color-mist) 100%);
+  background: var(--color-mist);
   border: 1px solid rgba(255, 255, 255, 0.45);
   border-radius: var(--radius-xl);
   padding: 42px 44px 28px;
@@ -554,7 +558,7 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(22, 38, 35, 0) 38%, rgba(22, 38, 35, 0.62) 100%);
+  background: linear-gradient(180deg, rgba(17, 34, 29, 0) 38%, rgba(17, 34, 29, 0.62) 100%);
   pointer-events: none;
 }
 
@@ -567,7 +571,7 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
   color: #ffffff;
   font-family: var(--font-display);
   font-size: clamp(21px, 1.8vw, 26px);
-  font-weight: 300;
+  font-weight: 600;
   line-height: 1.28;
   letter-spacing: 0.005em;
   max-width: 14ch;
@@ -619,7 +623,7 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(22, 38, 35, 0.05) 30%, rgba(22, 38, 35, 0.72) 100%);
+  background: linear-gradient(180deg, rgba(17, 34, 29, 0.05) 30%, rgba(17, 34, 29, 0.72) 100%);
 }
 
 .hero-rail-card:hover {
@@ -715,7 +719,7 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
 .stat-number {
   font-family: var(--font-display);
   font-size: 40px;
-  font-weight: 400;
+  font-weight: 600;
   letter-spacing: -0.02em;
   color: var(--color-teal);
   margin-bottom: 8px;
@@ -822,7 +826,7 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
 .bento-number {
   font-family: var(--font-display);
   font-size: 15px;
-  font-weight: 400;
+  font-weight: 600;
   color: var(--color-teal-soft);
   letter-spacing: 0.16em;
 }
@@ -852,7 +856,7 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
 .bento-card-wide {
   grid-column: span 2;
   background: var(--color-ink);
-  border: 1px solid rgba(234, 241, 241, 0.12);
+  border: 1px solid rgba(250, 248, 244, 0.12);
   border-radius: var(--radius-lg);
   color: var(--color-text-light);
   padding: 64px 48px;
@@ -869,12 +873,13 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
   width: 480px;
   height: 480px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(87, 120, 119, 0.4) 0%, rgba(22, 38, 35, 0) 70%);
+  background: radial-gradient(circle, rgba(110, 150, 137, 0.4) 0%, rgba(17, 34, 29, 0) 70%);
   pointer-events: none;
 }
 
 .bento-card-wide .quote-emblem {
   font-family: var(--font-display);
+  font-weight: 600;
   font-size: 72px;
   line-height: 0.5;
   color: var(--color-sage);
@@ -887,7 +892,7 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
 .bento-card-wide .bento-quote {
   position: relative;
   font-family: var(--font-display);
-  font-weight: 300;
+  font-weight: 600;
   font-size: clamp(21px, 2.3vw, 29px);
   line-height: 1.55;
   color: #ffffff;
@@ -984,7 +989,7 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
 .sop-feature-title {
   font-family: var(--font-display);
   font-size: clamp(30px, 3.2vw, 40px);
-  font-weight: 400;
+  font-weight: 600;
   letter-spacing: -0.02em;
   line-height: 1.18;
   color: #ffffff;
@@ -994,7 +999,7 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
 .sop-feature-desc {
   font-size: 15.5px;
   line-height: 1.8;
-  color: rgba(234, 241, 241, 0.72);
+  color: rgba(250, 248, 244, 0.72);
   margin-bottom: 26px;
 }
 
@@ -1005,7 +1010,7 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
 
 .sop-feature-list li {
   font-size: 14px;
-  color: rgba(234, 241, 241, 0.78);
+  color: rgba(250, 248, 244, 0.78);
   padding: 12px 0;
   border-top: 1px solid var(--color-border-dark);
 }
@@ -1043,7 +1048,7 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
   font-size: 12.5px;
   text-decoration: underline;
   text-underline-offset: 5px;
-  text-decoration-color: rgba(234, 241, 241, 0.4);
+  text-decoration-color: rgba(250, 248, 244, 0.4);
 }
 .sop-btn-link:hover {
   text-decoration-color: #ffffff;
@@ -1074,7 +1079,7 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
 .services-more-title {
   font-family: var(--font-display);
   font-size: 22px;
-  font-weight: 400;
+  font-weight: 600;
   color: var(--color-ink);
   margin-bottom: 8px;
   padding-bottom: 16px;
@@ -1120,7 +1125,7 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
   display: block;
   font-family: var(--font-display);
   font-size: 19px;
-  font-weight: 400;
+  font-weight: 600;
   color: var(--color-ink);
   margin-bottom: 4px;
   transition: color var(--duration-fast) var(--ease-fluid);
@@ -1150,7 +1155,7 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
 .contact-info-title {
   font-family: var(--font-display);
   font-size: clamp(32px, 3.6vw, 44px);
-  font-weight: 400;
+  font-weight: 600;
   letter-spacing: -0.02em;
   line-height: 1.24;
   color: var(--color-ink);
@@ -1201,7 +1206,7 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
   height: 44px;
   flex-shrink: 0;
   border-radius: 50%;
-  background: rgba(41, 82, 85, 0.08);
+  background: rgba(14, 90, 65, 0.08);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1318,7 +1323,7 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
 .footer-brand-title {
   font-family: var(--font-display);
   font-size: 22px;
-  font-weight: 400;
+  font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: #ffffff;
@@ -1332,14 +1337,14 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
   font-size: 9px;
   letter-spacing: 0.24em;
   text-transform: uppercase;
-  color: rgba(234, 241, 241, 0.5);
+  color: rgba(250, 248, 244, 0.5);
   font-weight: 500;
 }
 
 .footer-brand-desc {
   font-size: 13.5px;
   line-height: 1.8;
-  color: rgba(234, 241, 241, 0.6);
+  color: rgba(250, 248, 244, 0.6);
   max-width: 320px;
 }
 
@@ -1375,7 +1380,7 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
 
 .footer-col-list a {
   font-size: 13.5px;
-  color: rgba(234, 241, 241, 0.62);
+  color: rgba(250, 248, 244, 0.62);
   text-decoration: none;
   transition: color var(--duration-fast) var(--ease-fluid);
   display: inline-block;
@@ -1387,7 +1392,7 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
 
 .footer-contact-info {
   font-size: 13.5px;
-  color: rgba(234, 241, 241, 0.62);
+  color: rgba(250, 248, 244, 0.62);
   line-height: 1.75;
   display: flex;
   flex-direction: column;
@@ -1395,7 +1400,7 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
 }
 
 .footer-contact-info strong {
-  color: rgba(234, 241, 241, 0.9);
+  color: rgba(250, 248, 244, 0.9);
   font-weight: 500;
 }
 
@@ -1411,7 +1416,7 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
   font-family: var(--font-meta);
   font-size: 10px;
   letter-spacing: 0.12em;
-  color: rgba(234, 241, 241, 0.45);
+  color: rgba(250, 248, 244, 0.45);
 }
 
 /* ─── SERVICE MODAL ─── */
@@ -1419,7 +1424,7 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
   position: fixed;
   inset: 0;
   z-index: 10000;
-  background: rgba(22, 38, 35, 0.55);
+  background: rgba(17, 34, 29, 0.55);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
   display: flex;
@@ -1458,7 +1463,7 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
   width: 34px;
   height: 34px;
   border-radius: 50%;
-  background: rgba(240, 245, 247, 0.9);
+  background: rgba(250, 248, 244, 0.9);
   border: none;
   font-size: 14px;
   cursor: pointer;
@@ -1497,7 +1502,7 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
 .modal-title {
   font-family: var(--font-display);
   font-size: 28px;
-  font-weight: 400;
+  font-weight: 600;
   letter-spacing: -0.015em;
   margin-bottom: 10px;
 }
@@ -1560,11 +1565,11 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
   font-family: var(--font-meta);
   font-size: 13px;
   letter-spacing: 0.06em;
-  color: rgba(234, 241, 241, 0.8);
+  color: rgba(250, 248, 244, 0.8);
   text-decoration: none;
   display: block;
   padding: 13px 0;
-  border-bottom: 1px solid rgba(234, 241, 241, 0.1);
+  border-bottom: 1px solid rgba(250, 248, 244, 0.1);
 }
 .mobile-drawer-list a:hover {
   color: #ffffff;
@@ -1771,6 +1776,23 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
     padding: 30px 22px;
   }
 }
+
+/* Brand CI v1.0 (Nov 2026): Keystone logo, Brick Orange accent */
+:root { --color-orange: #C85028; --color-orange-hover: #A9431F; --color-ember: #E06036; }
+.btn-primary-editorial { background: var(--color-orange) !important; color: #fff !important; }
+.btn-primary-editorial:hover { background: var(--color-orange-hover) !important; }
+.nav-btn { background: var(--color-orange) !important; color: #fff !important; border-color: var(--color-orange) !important; }
+.nav-btn:hover { background: var(--color-orange-hover) !important; }
+.hero-h1 em, h1 em, h2 em { font-style: normal; color: var(--color-orange); }
+.brand-logo { display: block; height: 52px; width: auto; margin-left: -8px; }
+.footer-logo { display: block; align-self: flex-start; height: 56px; width: auto; margin: 0 0 4px -9px; }
+.form-submit-btn { background: var(--color-orange) !important; border-color: var(--color-orange) !important; }
+.form-submit-btn:hover { background: var(--color-orange-hover) !important; }
+#global-nav { background: rgba(8, 61, 44, 0.97) !important; }
+.hero-h1, .section-title, .product-headline { font-weight: 600 !important; letter-spacing: -0.02em; }
+.hero-h1 em, .section-title em, .product-headline em { font-style: normal !important; font-weight: 600 !important; color: var(--color-orange); }
+@media (max-width: 640px) { .brand-logo { height: 40px; } }
+.th-nw { white-space: nowrap; }
 </style>
 </head>
 
@@ -1793,8 +1815,7 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
 <nav id="global-nav" aria-label="Global Navigation">
   <div class="nav-container">
     <a href="#hero" class="nav-brand">
-      <div class="nav-brand-title">R&B <span>Transolution</span></div>
-      <div class="nav-brand-subtitle">Hospitality Consulting</div>
+      <img class="brand-logo" src="assets/brand/rb-logo-horizontal-dark.svg" alt="R&amp;B Transolution" width="154" height="44">
     </a>
     
     <ul class="nav-menu">
@@ -1816,7 +1837,7 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
       <li><a href="#hero" onclick="toggleMobileDrawer()">หน้าแรก</a></li>
       <li><a href="#philosophy" onclick="toggleMobileDrawer()">แนวคิด (Our Philosophy)</a></li>
       <li><a href="#strengths" onclick="toggleMobileDrawer()">จุดเด่น (Our Strengths)</a></li>
-      <li><a href="#services" onclick="toggleMobileDrawer()">บริการเฉพาะทาง (Services)</a></li>
+      <li><a href="#services" onclick="toggleMobileDrawer()">บริการ<span class="th-nw">เฉพาะทาง</span> (Services)</a></li>
       <li><a href="showcase">บริการ SOP Standard</a></li>
       <li><a href="#contact" onclick="toggleMobileDrawer()" style="color:var(--color-accent-master);font-weight:600;">ติดต่อเรา (Contact Us)</a></li>
     </ul>
@@ -1831,7 +1852,7 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
         <div class="hero-copy">
           <div class="hero-eyebrow">For Hospitality Businesses</div>
           <h1 class="hero-h1">Create<br><em>Beyond</em><br>Standard</h1>
-          <p class="hero-sub">ที่ปรึกษาธุรกิจบริการครบวงจร ยกระดับและพลิกโฉมธุรกิจ Hospitality ด้วยกลยุทธ์และมาตรฐาน SOP ที่สร้างผลลัพธ์อย่างเป็นรูปธรรม</p>
+          <p class="hero-sub"><span class="th-nw">ที่ปรึกษา</span>ธุรกิจบริการ<span class="th-nw">ครบวงจร</span> ยกระดับและ<span class="th-nw">พลิกโฉม</span>ธุรกิจ Hospitality ด้วยกลยุทธ์และมาตรฐาน SOP ที่สร้างผลลัพธ์อย่างเป็น<span class="th-nw">รูปธรรม</span></p>
 
           <div class="hero-actions">
             <a href="#contact" class="btn-primary-editorial">นัดหมายปรึกษาฟรี</a>
@@ -1845,11 +1866,11 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
             </div>
             <div class="hero-badge">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
-              <span>ส่งมอบแผนงาน<br>ภายใน 5 วัน</span>
+              <span><span class="th-nw">ส่งมอบ</span>แผนงาน<br>ภายใน 5 วัน</span>
             </div>
             <div class="hero-badge">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12l4 6-10 12L2 9z"/><path d="M2 9h20"/><path d="m12 21-4-12"/><path d="m12 21 4-12"/></svg>
-              <span>มาตรฐานสากล<br>วัดผลได้จริง</span>
+              <span>มาตรฐานสากล<br>วัด<span class="th-nw">ผลได้</span>จริง</span>
             </div>
           </div>
         </div>
@@ -1890,15 +1911,15 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
       </div>
       <div class="stat-item reveal">
         <div class="stat-number">40+</div>
-        <div class="stat-label">โครงการที่ปรึกษา<br>ทั่วประเทศ</div>
+        <div class="stat-label">โครงการ<span class="th-nw">ที่ปรึกษา</span><br>ทั่วประเทศ</div>
       </div>
       <div class="stat-item reveal">
         <div class="stat-number">8</div>
-        <div class="stat-label">บริการเฉพาะทาง<br>ครบวงจร</div>
+        <div class="stat-label">บริการ<span class="th-nw">เฉพาะทาง</span><br><span class="th-nw">ครบวงจร</span></div>
       </div>
       <div class="stat-item reveal">
         <div class="stat-number">5 วัน</div>
-        <div class="stat-label">ส่งมอบแผนงาน<br>เบื้องต้น</div>
+        <div class="stat-label"><span class="th-nw">ส่งมอบ</span>แผนงาน<br>เบื้องต้น</div>
       </div>
       <div class="stat-item reveal">
         <div class="stat-number">Data</div>
@@ -1934,7 +1955,7 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
         </div>
         <div>
           <h3 class="bento-title">Transolution</h3>
-          <p class="bento-desc">มากกว่าการแก้ปัญหาเฉพาะหน้า คือการ Transformation ปรับเปลี่ยนโครงสร้าง วิธีคิด และระบบการทำงานของทั้งองค์กร เพื่อความยั่งยืนในระยะยาว</p>
+          <p class="bento-desc">มากกว่าการแก้ปัญหาเฉพาะหน้า คือการ Transformation <span class="th-nw">ปรับเปลี่ยน</span>โครงสร้าง วิธีคิด และระบบ<span class="th-nw">การทำงาน</span>ของทั้งองค์กร เพื่อความยั่งยืนในระยะยาว</p>
         </div>
       </div>
 
@@ -1946,7 +1967,7 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
         </div>
         <div>
           <h3 class="bento-title">Global Standard</h3>
-          <p class="bento-desc">ทำงานด้วยมาตรฐานเดียวกับองค์กรระดับสากล ทุกกลยุทธ์ขับเคลื่อนด้วยข้อมูลจริง (Data-Driven) และวัดผลได้อย่างเป็นรูปธรรม เพื่อยกระดับทีมอย่างแท้จริง</p>
+          <p class="bento-desc">ทำงานด้วยมาตรฐานเดียวกับองค์กรระดับสากล ทุกกลยุทธ์<span class="th-nw">ขับเคลื่อนด้วย</span><span class="th-nw">ข้อมูลจริง</span> (Data-Driven) และวัด<span class="th-nw">ผลได้</span>อย่างเป็น<span class="th-nw">รูปธรรม</span> เพื่อยกระดับทีมอย่างแท้จริง</p>
         </div>
       </div>
 
@@ -1958,7 +1979,7 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
         </div>
         <div>
           <h3 class="bento-title">Human-Centered</h3>
-          <p class="bento-desc">เบื้องหลังทุกระบบและกระบวนการคือ "คน" เราออกแบบทุกขั้นตอน โดยยึดประสบการณ์ของทั้งพนักงานและลูกค้าเป็นศูนย์กลางในการดำเนินงาน</p>
+          <p class="bento-desc">เบื้องหลังทุกระบบและกระบวนการคือ "คน" เราออกแบบทุก<span class="th-nw">ขั้นตอน</span> โดยยึดประสบการณ์ของทั้งพนักงานและลูกค้าเป็นศูนย์กลางในการดำเนินงาน</p>
         </div>
       </div>
 
@@ -1966,7 +1987,7 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
       <div class="bento-card-wide reveal">
         <span class="quote-emblem">“</span>
         <blockquote class="bento-quote">
-          ไม่มีธุรกิจบริการไหนที่แก้ไม่ได้ มีแต่ปัญหาที่ยังไม่ถูกมองอย่างถูกต้อง<br>— นั่นคือสิ่งที่เราเข้ามาทำ
+          ไม่มีธุรกิจบริการไหนที่แก้ไม่ได้ มีแต่ปัญหาที่ยังไม่ถูกมองอย่าง<span class="th-nw">ถูกต้อง</span><br>— นั่นคือสิ่งที่เราเข้ามาทำ
         </blockquote>
         <cite>— Itthirat, Founder · R&B Transolution</cite>
       </div>
@@ -1989,13 +2010,13 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
       <div class="strength-card reveal">
         <svg class="strength-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
         <h3 class="strength-title">Fast Action</h3>
-        <p class="strength-body">กระบวนการทำงานกระชับ เริ่มต้นแก้ไขและส่งมอบแผนงานเบื้องต้นได้ภายใน 5 วันทำการ</p>
+        <p class="strength-body">กระบวน<span class="th-nw">การทำงาน</span>กระชับ เริ่มต้นแก้ไขและ<span class="th-nw">ส่งมอบ</span>แผนงานเบื้องต้นได้ภายใน 5 วันทำการ</p>
       </div>
 
       <div class="strength-card reveal">
         <svg class="strength-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
         <h3 class="strength-title">Data-Driven</h3>
-        <p class="strength-body">ใช้ข้อมูลจริงขององค์กรในการวิเคราะห์ ไม่ใช้ความรู้สึก เพื่อผลลัพธ์ที่แม่นยำและตรงจุดที่สุด</p>
+        <p class="strength-body">ใช้<span class="th-nw">ข้อมูลจริง</span>ขององค์กรในการวิเคราะห์ ไม่ใช้<span class="th-nw">ความรู้สึก</span> เพื่อผลลัพธ์ที่แม่นยำและ<span class="th-nw">ตรงจุด</span>ที่สุด</p>
       </div>
 
       <div class="strength-card reveal">
@@ -2011,19 +2032,19 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
           <line x1="17" y1="16" x2="23" y2="16"></line>
         </svg>
         <h3 class="strength-title">Tailor-made</h3>
-        <p class="strength-body">ไม่มีสูตรสำเร็จตายตัว ออกแบบแผนกลยุทธ์ให้เหมาะกับโจทย์ ขนาด และงบประมาณเฉพาะของธุรกิจคุณ</p>
+        <p class="strength-body">ไม่มีสูตรสำเร็จตายตัว ออกแบบแผนกลยุทธ์ให้<span class="th-nw">เหมาะกับ</span>โจทย์ ขนาด และ<span class="th-nw">งบประมาณ</span>เฉพาะของธุรกิจคุณ</p>
       </div>
 
       <div class="strength-card reveal">
         <svg class="strength-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><polyline points="16 11 18 13 22 9"/></svg>
         <h3 class="strength-title">Expert Team</h3>
-        <p class="strength-body">รวมผู้เชี่ยวชาญหลากสาขาที่เข้าใจหน้างานจริง ร่วมมือกันเพื่ออุดรอยรั่วและสร้างโอกาสเติบโต</p>
+        <p class="strength-body">รวม<span class="th-nw">ผู้เชี่ยวชาญ</span>หลากสาขาที่เข้าใจหน้างานจริง <span class="th-nw">ร่วมมือ</span>กันเพื่ออุดรอยรั่วและสร้างโอกาสเติบโต</p>
       </div>
 
       <div class="strength-card reveal">
         <svg class="strength-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 12c-2-2.67-4-4-6-4a4 4 0 1 0 0 8c2 0 4-1.33 6-4zm0 0c2 2.67 4 4 6 4a4 4 0 1 0 0-8c-2 0-4 1.33-6 4z"/></svg>
         <h3 class="strength-title">Long-term Partner</h3>
-        <p class="strength-body">เราไม่ทิ้งงาน พร้อมเป็นที่ปรึกษาและติดตามผลต่อเนื่อง เพื่อให้มั่นใจในทุกก้าวของการขยายตัว</p>
+        <p class="strength-body">เราไม่ทิ้งงาน พร้อมเป็น<span class="th-nw">ที่ปรึกษา</span>และติดตามผล<span class="th-nw">ต่อเนื่อง</span> เพื่อให้มั่นใจในทุกก้าวของการขยายตัว</p>
       </div>
     </div>
   </section>
@@ -2031,22 +2052,22 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
   <!-- SERVICES SECTION (MAGNOLIA EDITORIAL LOOKBOOK) -->
   <section id="services" class="main-section">
     <div class="section-header reveal">
-      <h2 class="section-title">บริการเฉพาะทางที่ครบวงจร</h2>
+      <h2 class="section-title">บริการ<span class="th-nw">เฉพาะทาง</span>ที่<span class="th-nw">ครบวงจร</span></h2>
     </div>
 
     <div class="sop-feature reveal">
       <div class="sop-feature-text">
         <div class="sop-feature-tag">บริการหลัก</div>
         <h3 class="sop-feature-title">SOP Creation &amp; Engineering</h3>
-        <p class="sop-feature-desc">จัดทำคู่มือปฏิบัติงานมาตรฐาน เพื่อคงคุณภาพการดำเนินงานและรองรับการขยายสาขา</p>
+        <p class="sop-feature-desc">จัดทำคู่มือปฏิบัติงานมาตรฐาน เพื่อคงคุณภาพการดำเนินงานและรองรับการ<span class="th-nw">ขยายสาขา</span></p>
         <ul class="sop-feature-list">
           <li>เข้าสำรวจหน้างานและสัมภาษณ์ทีมงาน (Onsite Audit)</li>
           <li>คู่มือฉบับเต็ม ผังกระบวนการ และ Daily Checklist</li>
           <li>Recipe Standard Cards พร้อมวิเคราะห์ต้นทุนต่อจาน</li>
-          <li>Workshop ฝึกอบรมทีมงานจริง</li>
+          <li>Workshop <span class="th-nw">ฝึกอบรม</span>ทีมงานจริง</li>
         </ul>
         <div class="sop-feature-actions">
-          <a href="showcase" class="sop-btn-primary">ดูรายละเอียด SOP</a>
+          <a href="showcase" class="sop-btn-primary">ดู<span class="th-nw">รายละเอียด</span> SOP</a>
           <a href="#contact" class="sop-btn-link">ปรึกษาฟรี</a>
         </div>
       </div>
@@ -2068,19 +2089,19 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
         </a>
         <a href="#services" class="service-row" onclick="openServiceModal(2);return false;">
           <span class="service-row-title">Monthly P&amp;L Report</span>
-          <span class="service-row-desc">จัดทำและวิเคราะห์รายงานกำไร-ขาดทุนรายเดือนสำหรับธุรกิจบริการอย่างถูกต้องและเป็นระบบ</span>
+          <span class="service-row-desc">จัดทำและวิเคราะห์รายงานกำไร-ขาดทุนรายเดือนสำหรับธุรกิจบริการอย่าง<span class="th-nw">ถูกต้อง</span>และเป็นระบบ</span>
         </a>
         <a href="#services" class="service-row" onclick="openServiceModal(3);return false;">
           <span class="service-row-title">Hospitality Workshop</span>
-          <span class="service-row-desc">เวิร์กชอปอบรมทักษะงานบริการ Service Mind และการสื่อสารอย่างมืออาชีพ</span>
+          <span class="service-row-desc">เวิร์กชอปอบรมทักษะงานบริการ Service Mind และ<span class="th-nw">การสื่อสาร</span>อย่าง<span class="th-nw">มืออาชีพ</span></span>
         </a>
         <a href="#services" class="service-row" onclick="openServiceModal(4);return false;">
           <span class="service-row-title">SWOT Analysis</span>
-          <span class="service-row-desc">วิเคราะห์จุดแข็ง-จุดอ่อน และประเมินโอกาสอุปสรรคเพื่อปลดล็อกศักยภาพสูงสุดของธุรกิจ</span>
+          <span class="service-row-desc">วิเคราะห์จุดแข็ง-จุดอ่อน และประเมินโอกาสอุปสรรคเพื่อ<span class="th-nw">ปลดล็อก</span>ศักยภาพสูงสุดของธุรกิจ</span>
         </a>
         <a href="#services" class="service-row" onclick="openServiceModal(8);return false;">
           <span class="service-row-title">Price Optimization</span>
-          <span class="service-row-desc">วางกลยุทธ์ราคาห้องพักและวิเคราะห์คู่แข่งเพื่อยอดจองและผลกำไรสูงสุด</span>
+          <span class="service-row-desc">วางกลยุทธ์ราคาห้องพักและวิเคราะห์คู่แข่งเพื่อยอดจองและ<span class="th-nw">ผลกำไร</span>สูงสุด</span>
         </a>
         <a href="#services" class="service-row" onclick="openServiceModal(7);return false;">
           <span class="service-row-title">R&amp;B Trans PMS</span>
@@ -2094,7 +2115,7 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
   <section id="contact" class="band-white">
     <div class="contact-grid">
       <div class="reveal">
-        <h2 class="contact-info-title">พร้อมยกระดับ<br>ธุรกิจบริการของคุณหรือยัง</h2>
+        <h2 class="contact-info-title">พร้อมยกระดับ<br>ธุรกิจบริการของคุณ<span class="th-nw">หรือยัง</span></h2>
         <p class="contact-info-desc">ทีมงาน R&B Transolution พร้อมรับฟังโจทย์และร่วมออกแบบแนวทางที่เหมาะสมที่สุด สำหรับโรงแรม รีสอร์ท สปา ร้านอาหาร และเครือบริการระดับสากล</p>
         
         <div class="contact-channels">
@@ -2165,7 +2186,7 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
             </select>
           </div>
           <div class="form-group">
-            <label for="contact-notes">รายละเอียดเพิ่มเติม / Message</label>
+            <label for="contact-notes"><span class="th-nw">รายละเอียด</span>เพิ่มเติม / Message</label>
             <textarea id="contact-notes" class="form-textarea" placeholder="อธิบายสั้นๆ เกี่ยวกับธุรกิจและความต้องการของคุณ..."></textarea>
           </div>
           <button type="submit" id="submit-btn" class="form-submit-btn">ส่งข้อความหาเรา</button>
@@ -2180,10 +2201,10 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
   <div class="footer-top-grid">
     <!-- Col 1: Brand Info -->
     <div class="footer-col-brand">
-      <div class="footer-brand-title">R&B <span>Transolution</span></div>
+      <img class="footer-logo" src="assets/brand/rb-logo-horizontal-dark.svg" alt="R&amp;B Transolution" width="182" height="52">
       <div class="footer-brand-tagline">Hospitality Consulting</div>
       <p class="footer-brand-desc">
-        Create Beyond Standard — ที่ปรึกษาธุรกิจบริการครบวงจร ยกระดับและพลิกโฉมธุรกิจ Hospitality ด้วยกลยุทธ์และมาตรฐาน SOP ที่สร้างผลลัพธ์อย่างเป็นรูปธรรม
+        Create Beyond Standard — <span class="th-nw">ที่ปรึกษา</span>ธุรกิจบริการ<span class="th-nw">ครบวงจร</span> ยกระดับและ<span class="th-nw">พลิกโฉม</span>ธุรกิจ Hospitality ด้วยกลยุทธ์และมาตรฐาน SOP ที่สร้างผลลัพธ์อย่างเป็น<span class="th-nw">รูปธรรม</span>
       </p>
     </div>
 
