@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<meta name="theme-color" content="#083D2C" />
+<meta name="theme-color" content="#08404B" />
 <meta name="robots" content="noindex" />
 <title>ขอบคุณสำหรับการติดต่อ | R&B Transolution</title>
 <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
@@ -14,15 +14,15 @@
 <link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root {
-    --ink: #083D2C;
-    --teal: #0E5A41;
-    --teal-hover: #083D2C;
-    --teal-soft: #6E9689;
-    --sage: #A9C2BA;
+    --ink: #08404B;
+    --teal: #00687A;
+    --teal-hover: #08404B;
+    --teal-soft: #5E9AA5;
+    --sage: #A8D3D9;
     --mist: #FAF8F4;
-    --mist-deep: #EEF3F1;
-    --muted: #33443F;
-    --line: rgba(17, 34, 29, 0.1);
+    --mist-deep: #EAF4F5;
+    --muted: #33494E;
+    --line: rgba(15, 42, 48, 0.1);
     --display: 'Plus Jakarta Sans', 'Anuphan', sans-serif;
     --body: 'Anuphan', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   }
@@ -75,7 +75,7 @@
   .mark {
     width: 54px;
     height: 54px;
-    border: 1px solid rgba(14, 90, 65, 0.25);
+    border: 1px solid rgba(0, 104, 122, 0.25);
     border-radius: 50%;
     display: flex;
     align-items: center;
@@ -132,7 +132,7 @@
     transition: background 260ms cubic-bezier(0.4, 0, 0.2, 1), border-color 260ms, color 260ms;
   }
   .btn svg { width: 15px; height: 15px; stroke-width: 1.5; }
-  .btn:hover { background: #ffffff; border-color: rgba(17, 34, 29, 0.2); }
+  .btn:hover { background: #ffffff; border-color: rgba(15, 42, 48, 0.2); }
 
   .btn-primary {
     background: var(--teal);
@@ -156,7 +156,7 @@
     font-size: 12.5px;
     color: var(--teal);
     text-decoration: none;
-    border-bottom: 1px solid rgba(14, 90, 65, 0.35);
+    border-bottom: 1px solid rgba(0, 104, 122, 0.35);
     padding-bottom: 3px;
   }
   .back:hover { color: var(--ink); border-color: var(--ink); }
@@ -185,8 +185,8 @@
     .btn { justify-content: center; }
   }
 
-/* Brand CI v1.0 (Nov 2026): Keystone logo, Brick Orange accent */
-:root { --color-orange: #C85028; --color-orange-hover: #A9431F; --color-ember: #E06036; }
+/* Brand accent */
+:root { --color-orange: #DD6326; --color-orange-hover: #C25219; --color-ember: #F59B5B; }
 .btn-primary-editorial { background: var(--color-orange) !important; color: #fff !important; }
 .btn-primary-editorial:hover { background: var(--color-orange-hover) !important; }
 .nav-btn { background: var(--color-orange) !important; color: #fff !important; border-color: var(--color-orange) !important; }
@@ -198,12 +198,22 @@
 .form-submit-btn:hover { background: var(--color-orange-hover) !important; }
 @media (max-width: 640px) { .brand-logo { height: 36px; } }
 .th-nw { white-space: nowrap; }
+
+/* Brand CI v2.0 (Dec 2026): RB monogram, logo teal + tangerine */
+.nav-brand { flex-direction: row !important; align-items: center !important; }
+.brand-lockup { display: flex; align-items: center; gap: 12px; }
+.brand-mark { display: block; width: 48px; height: 48px; }
+.brand-word { display: flex; flex-direction: column; gap: 2px; line-height: 1.1; }
+.brand-word-name { font-family: var(--font-display); font-weight: 600; font-size: 17px; color: #fff; letter-spacing: 0.01em; }
+.brand-word-sub { font-family: var(--font-meta); font-size: 10px; font-weight: 500; letter-spacing: 0.22em; text-transform: uppercase; color: var(--color-sage); }
+.footer-logo { width: 128px; height: 128px; margin: 0 0 6px -4px; }
+@media (max-width: 640px) { .brand-mark { width: 40px; height: 40px; } .brand-word-name { font-size: 15px; } .brand-word-sub { font-size: 9px; } }
 </style>
 </head>
 <body>
 
 <main class="shell">
-  <img src="assets/brand/rb-logo-horizontal.svg" alt="R&amp;B Transolution" width="196" height="56" style="display:block;height:56px;width:auto;margin:0 auto 4px">
+  <img src="assets/brand/rb-emblem-teal.svg" alt="R&amp;B Transolution, Rich &amp; Beyond" width="112" height="112" style="display:block;width:112px;height:112px;margin:0 auto 8px">
 
   <div class="mark" aria-hidden="true">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
