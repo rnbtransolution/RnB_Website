@@ -1586,6 +1586,53 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
   transform: translateY(0);
 }
 
+/* ─── GOLDEN RATIO LAYER (φ = 1.618) ───
+   Spacing follows the Fibonacci run 5 8 13 21 34 55 89 144.
+   Type steps multiply by φ: 16 → 26 → 42 → 68.
+   Column splits are φ : 1, and the hero is 1 : 1 : 0.618 (copy | image | rail),
+   so image + rail = φ × copy and image = φ × rail. */
+:root {
+  --phi: 1.618;
+  --phi-inv: 0.618;
+  --fib-5: 5px; --fib-8: 8px; --fib-13: 13px; --fib-21: 21px;
+  --fib-34: 34px; --fib-55: 55px; --fib-89: 89px; --fib-144: 144px;
+  --step-0: 16px;
+  --step-1: clamp(20px, 1.6vw, 26px);
+  --step-2: clamp(30px, 3.3vw, 42px);
+  --step-3: clamp(42px, 5.2vw, 68px);
+  --radius-sm: 8px;
+  --radius-md: 13px;
+  --radius-lg: 21px;
+  --radius-xl: 34px;
+}
+
+.hero-shell { padding: var(--fib-34) var(--fib-55) var(--fib-21); }
+.hero-main { grid-template-columns: 1fr 1fr 0.618fr; gap: var(--fib-34); }
+.hero-rail { gap: var(--fib-13); }
+.hero-rail-card { min-height: 0; padding: var(--fib-21); }
+.hero-h1 { font-size: var(--step-3); margin-bottom: var(--fib-21); }
+.hero-sub { font-size: var(--step-0); margin-bottom: var(--fib-34); }
+.hero-actions { gap: var(--fib-21); margin-bottom: var(--fib-34); }
+#hero { padding: var(--fib-55) var(--fib-34) var(--fib-144); }
+
+.stats-grid { margin-top: calc(var(--fib-89) * -1); padding: var(--fib-34) var(--fib-21); gap: var(--fib-13); }
+
+.main-section { padding: var(--fib-144) var(--fib-34); }
+.band-white { padding: var(--fib-89) var(--fib-55); }
+.section-header { margin-bottom: var(--fib-55); max-width: 721px; }
+.section-title { font-size: var(--step-2); }
+
+.bento-grid-4, .strengths-grid { gap: var(--fib-21); }
+.bento-card { padding: var(--fib-55) var(--fib-34); }
+.bento-card-header { margin-bottom: var(--fib-34); }
+.bento-title { font-size: var(--step-1); }
+
+.sop-feature { grid-template-columns: 1.618fr 1fr; margin-bottom: var(--fib-55); }
+.services-more-grid { column-gap: var(--fib-55); }
+.contact-grid { grid-template-columns: 1fr 1.618fr; gap: var(--fib-55); max-width: 1160px; }
+.footer-top-grid { grid-template-columns: 1.618fr 1fr 1fr 1fr; margin-bottom: var(--fib-55); gap: var(--fib-34); }
+.site-footer, footer { padding-top: var(--fib-89); }
+
 /* ─── RESPONSIVE ─── */
 @media (max-width: 1120px) {
   .hero-main {
