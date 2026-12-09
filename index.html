@@ -2225,10 +2225,6 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
           <span class="service-row-title">Price Optimization</span>
           <span class="service-row-desc">วางกลยุทธ์ราคาห้องพักและวิเคราะห์คู่แข่งเพื่อยอดจองและ<span class="th-nw">ผลกำไร</span>สูงสุด</span>
         </a>
-        <a href="#services" class="service-row" onclick="openServiceModal(7);return false;">
-          <span class="service-row-title">R&amp;B Trans PMS</span>
-          <span class="service-row-desc">ระบบบริหารจัดการโรงแรมออนไลน์ จ่ายครั้งเดียว 2,999 บาท ไม่มีค่าบริการรายเดือน</span>
-        </a>
       </div>
     </div>
   </section>
@@ -2299,7 +2295,6 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
               <option value="">เลือกบริการ</option>
               <option>SOP Creation &amp; Engineering</option>
               <option>Recipe SOPs</option>
-              <option>R&B Trans PMS (Hotel PMS)</option>
               <option>Menu Engineering</option>
               <option>Monthly P&amp;L Report</option>
               <option>Hospitality Workshop</option>
@@ -2353,7 +2348,6 @@ p, span, label, input, select, textarea, button, .hero-sub, .bento-desc, .streng
         <li><a href="#services" onclick="openServiceModal(2)">Monthly P&amp;L Report</a></li>
         <li><a href="#services" onclick="openServiceModal(3)">Hospitality Workshop</a></li>
         <li><a href="#services" onclick="openServiceModal(4)">SWOT Analysis</a></li>
-        <li><a href="#services" onclick="openServiceModal(7)">R&B Trans PMS</a></li>
       </ul>
     </div>
 
@@ -2401,7 +2395,6 @@ const servicesData = {
   4:{tag:'04 · Strategy',title:'SWOT Analysis',tagline:'รู้เขารู้เรา วิเคราะห์จุดแข็งจุดอ่อนเพื่อหาโอกาสเติบโต',img:'https://images.pexels.com/photos/669612/pexels-photo-669612.jpeg?auto=compress&w=800',desc:'บริการวิเคราะห์ SWOT Solutions เจาะลึก 360 องศา สำหรับธุรกิจร้านอาหารและโรงแรม ระบุแนวทางการสร้างความได้เปรียบเหนือคู่แข่ง',features:['SWOT Matrix Report: รายงานฉบับเต็มระบุจุดแข็ง-จุดอ่อน และโอกาส-อุปสรรค','Personal Consultation: พูดคุยให้คำปรึกษาส่วนตัวผ่าน Video Call 30 นาที','Strategic Roadmap: จัดวางแผนกลยุทธ์การตลาดและการจัดการเฉพาะองค์กร']},
   5:{tag:'05 · Operations',title:'SOP Creation & Engineering',tagline:'สร้างระบบที่มั่นคง เพื่อการเติบโตและขยายสาขา',img:'assets/sop_suite_mockup.jpg',desc:'บริการเขียนคู่มือขั้นตอนการปฏิบัติงานมาตรฐาน (SOPs) สำหรับร้านอาหาร โรงแรม คลินิก สปา เพื่อควบคุมคุณภาพ และรองรับการขยายสาขา',features:['Operations Manual: คู่มือระบบปฏิบัติงานแบบเข้าใจง่ายสำหรับทุกแผนก','Recipe Cards & Standards: จัดทำมาตรฐานสูตรและเช็คลิสต์ตรวจสอบความสะอาด','Scalable Systems: จัดวางโครงสร้างมาตรฐานเพื่อการเทรนพนักงานใหม่']},
   6:{tag:'06 · Standards',title:'Recipe SOPs',tagline:'ปรับสูตรอาหารสู่มาตรฐาน พร้อมคำนวณต้นทุนต่อจานอย่างแม่นยำ',img:'https://images.pexels.com/photos/4252139/pexels-photo-4252139.jpeg?auto=compress&w=800',desc:'บริการรับเขียนและจัดทำคู่มือสูตรอาหารและเครื่องดื่มมาตรฐาน ปรับภาษาหน้างานเป็นเอกสารระบบมืออาชีพ พร้อมวิเคราะห์ต้นทุนวัตถุดิบต่อจาน',features:['Recipe Standardization: ปรับภาษาหน้างานเป็นสูตรมาตรฐาน ละเอียดเป็นระบบ','Cost & Pricing Analysis: คำนวณต้นทุนวัตถุดิบต่อจาน พร้อมแนะนำราคาขาย','Premium Design: จัดทำรูปเล่ม PDF สวยงาม ระดับโรงแรม 5 ดาว']},
-  7:{tag:'07 · Technology',title:'R&B Trans PMS',tagline:'ระบบ PMS โรงแรม ราคาเบา ใช้งานจริงได้ทันที ไม่ต้องจ่ายรายเดือน',img:'assets/pms_dashboard_mockup.jpg',desc:'ระบบบริหารจัดการโรงแรม (PMS) สำหรับโรงแรมขนาดเล็ก / SME / รีสอร์ทโลคอล ติดตั้งออนไลน์ ข้อมูลเป็นของคุณ 100% ค่าติดตั้งครั้งเดียว 2,999 บาท',features:['บริหารห้องพัก: รองรับงานจอง บริหารห้อง และติดตามสถานะลูกค้าครบถ้วน','ข้อมูลปลอดภัย: เป็นของคุณ 100% ไม่ต้องพึ่งพา Server ภายนอก','ค่าติดตั้งครั้งเดียว 2,999 บาท: ไม่มีค่าบริการรายเดือน ไม่มีสัญญาผูกมัด','เหมาะกับโรงแรม 10–50 ห้อง: ใช้งานง่าย ไม่ซับซ้อน ทีมเล็กทำได้ทันที']},
   8:{tag:'08 · Revenue',title:'Price Optimization',tagline:'วางกลยุทธ์ราคาห้องพัก เพื่อยอดจองเฉลี่ยและกำไรสูงสุด',img:'https://images.pexels.com/photos/271643/pexels-photo-271643.jpeg?auto=compress&w=800',desc:'บริการวางโครงสร้างและให้คำแนะนำกลยุทธ์ราคาห้องพักที่เหมาะสม สำหรับโรงแรม บูทีครีสอร์ต หรือวิลล่าขนาดเล็ก อิงข้อมูลอุปสงค์คู่แข่ง',features:['Market Pricing Strategy: วิเคราะห์โครงสร้างราคากลางและฤดูกาล','Dynamic Pricing Guide: แนะนำการปรับราคายืดหยุ่นตาม Demand-Driven','Channel Consultation: ให้คำปรึกษาการตั้งราคาขายผ่านช่องทางออนไลน์ต่างๆ']}
 };
 
