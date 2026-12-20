@@ -1,0 +1,115 @@
+.festive-dialog {
+  width: min(520px, calc(100% - 32px));
+  max-height: calc(100dvh - 32px);
+  margin: auto;
+  padding: 0;
+  border: 1px solid rgba(168, 211, 217, .4);
+  border-radius: 18px;
+  background: #08404B;
+  color: #FAF8F4;
+  overflow: auto;
+  box-shadow: 0 24px 80px rgba(8, 64, 75, .24) !important;
+}
+
+.festive-dialog::backdrop {
+  background: rgba(15, 42, 48, .7);
+  backdrop-filter: blur(5px);
+}
+
+.festive-card {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 48px 44px 40px;
+  text-align: center;
+  font-family: 'Anuphan', sans-serif;
+}
+
+.festive-card::before,
+.festive-card::after {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  width: 230px;
+  height: 230px;
+  border: 1px solid rgba(168, 211, 217, .18);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.festive-card::before { top: -168px; left: -100px; }
+.festive-card::after { right: -112px; bottom: -172px; }
+
+.festive-close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 1px solid rgba(250, 248, 244, .28);
+  border-radius: 50%;
+  background: transparent;
+  color: #FAF8F4;
+  font: 22px/1 'Anuphan', sans-serif;
+  cursor: pointer;
+}
+
+.festive-close:hover { background: rgba(250, 248, 244, .12); }
+.festive-close:focus-visible,
+.festive-action:focus-visible { outline: 2px solid #A8D3D9; outline-offset: 3px; }
+
+.festive-mark { display: block; width: 64px; height: 64px; margin: 0 auto 20px; }
+.festive-eyebrow {
+  margin: 0 0 12px;
+  color: #A8D3D9;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+}
+
+.festive-title {
+  margin: 0;
+  color: #FAF8F4 !important;
+  font-family: 'Plus Jakarta Sans', 'Anuphan', sans-serif;
+  font-size: clamp(27px, 6vw, 38px);
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.festive-title span { display: block; color: #A8D3D9; }
+.festive-rule { width: 48px; height: 1px; margin: 24px auto; background: #5E9AA5; }
+.festive-thai { margin: 0 0 12px; font-size: 17px; line-height: 1.75; }
+.festive-english { margin: 0; color: rgba(250, 248, 244, .82); font-size: 14px; line-height: 1.7; }
+.festive-signature {
+  margin: 24px 0 0;
+  color: #A8D3D9;
+  font-family: 'Plus Jakarta Sans', 'Anuphan', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .04em;
+}
+
+.festive-action {
+  min-height: 44px;
+  margin-top: 28px;
+  padding: 10px 28px;
+  border: 0;
+  border-radius: 999px;
+  background: #FAF8F4;
+  color: #08404B;
+  font: 600 14px/1.5 'Anuphan', sans-serif;
+  cursor: pointer;
+}
+
+.festive-action:hover { background: #A8D3D9; }
+
+@media (max-width: 480px) {
+  .festive-card { padding: 46px 24px 32px; }
+  .festive-mark { width: 56px; height: 56px; margin-bottom: 16px; }
+  .festive-thai { font-size: 15px; }
+  .festive-english { font-size: 13px; }
+}
