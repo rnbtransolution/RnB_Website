@@ -3,16 +3,16 @@
   max-height: calc(100dvh - 32px);
   margin: auto;
   padding: 0;
-  border: 1px solid rgba(168, 211, 217, .4);
-  border-radius: 18px;
+  border: 1px solid rgba(168, 211, 217, .35);
+  border-radius: 20px;
   background: #08404B;
   color: #FAF8F4;
   overflow: auto;
-  box-shadow: 0 24px 80px rgba(8, 64, 75, .24) !important;
+  box-shadow: 0 28px 90px rgba(4, 30, 36, .45) !important;
 }
 
 .festive-dialog::backdrop {
-  background: rgba(15, 42, 48, .7);
+  background: rgba(15, 42, 48, .72);
   backdrop-filter: blur(5px);
 }
 
@@ -20,30 +20,98 @@
   position: relative;
   isolation: isolate;
   overflow: hidden;
-  padding: 48px 44px 40px;
+  padding: 0 44px 36px;
   text-align: center;
   font-family: 'Anuphan', sans-serif;
+  background:
+    radial-gradient(ellipse 70% 42% at 50% 0, rgba(245, 155, 91, .16), transparent 70%),
+    radial-gradient(ellipse 90% 50% at 50% 100%, rgba(0, 104, 122, .55), transparent 75%);
 }
 
-.festive-card::before,
-.festive-card::after {
-  content: '';
+/* Snow */
+.festive-snow { position: absolute; inset: 0; z-index: -1; pointer-events: none; }
+.festive-snow i {
   position: absolute;
-  z-index: -1;
-  width: 230px;
-  height: 230px;
-  border: 1px solid rgba(168, 211, 217, .18);
+  top: -12px;
   border-radius: 50%;
-  pointer-events: none;
+  background: #FAF8F4;
+  animation: festive-fall linear infinite;
 }
 
-.festive-card::before { top: -168px; left: -100px; }
-.festive-card::after { right: -112px; bottom: -172px; }
+@keyframes festive-fall {
+  from { transform: translate3d(0, 0, 0); }
+  to   { transform: translate3d(var(--drift, 20px), 760px, 0); }
+}
 
+/* String lights */
+.festive-lights { position: absolute; top: 0; left: 0; z-index: -1; display: block; width: 100%; height: auto; overflow: visible; }
+.festive-lights .wire { fill: none; stroke: rgba(168, 211, 217, .55); stroke-width: 1.2; }
+.festive-lights .cap { fill: #5E9AA5; }
+.festive-lights .bulb { animation: festive-twinkle 2.6s ease-in-out infinite; }
+.festive-lights .bulb.c1 { fill: #F59B5B; }
+.festive-lights .bulb.c2 { fill: #FAF8F4; }
+.festive-lights .bulb.c3 { fill: #A8D3D9; }
+
+@keyframes festive-twinkle {
+  0%, 100% { opacity: 1; }
+  50% { opacity: .35; }
+}
+
+/* Hanging crest ornament */
+.festive-ornament {
+  position: relative;
+  width: 132px;
+  margin: 4px auto 18px;
+  transform-origin: 50% 0;
+  animation: festive-swing 5s ease-in-out infinite;
+}
+
+.festive-ornament::before {
+  content: '';
+  display: block;
+  width: 1px;
+  height: 30px;
+  margin: 0 auto;
+  background: rgba(250, 248, 244, .6);
+}
+
+.festive-ornament-cap {
+  display: block;
+  width: 22px;
+  height: 11px;
+  margin: 0 auto -3px;
+  border-radius: 4px 4px 2px 2px;
+  background: #F59B5B;
+  position: relative;
+  z-index: 1;
+}
+
+.festive-ornament-ball {
+  display: grid;
+  place-items: center;
+  width: 132px;
+  height: 132px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 34% 30%, #0A7F93, #00687A 55%, #005463);
+  box-shadow:
+    0 0 0 4px rgba(245, 155, 91, .9),
+    0 0 0 9px rgba(250, 248, 244, .08),
+    0 14px 34px rgba(0, 0, 0, .35);
+}
+
+.festive-ornament-ball img { display: block; width: 112px; height: 112px; }
+
+@keyframes festive-swing {
+  0%, 100% { transform: rotate(-2.5deg); }
+  50% { transform: rotate(2.5deg); }
+}
+
+/* Close */
 .festive-close {
   position: absolute;
   top: 14px;
   right: 14px;
+  z-index: 2;
   display: grid;
   place-items: center;
   width: 36px;
@@ -51,23 +119,24 @@
   padding: 0;
   border: 1px solid rgba(250, 248, 244, .28);
   border-radius: 50%;
-  background: transparent;
+  background: rgba(8, 64, 75, .6);
   color: #FAF8F4;
   font: 22px/1 'Anuphan', sans-serif;
   cursor: pointer;
 }
 
-.festive-close:hover { background: rgba(250, 248, 244, .12); }
+.festive-close:hover { background: rgba(250, 248, 244, .14); }
 .festive-close:focus-visible,
 .festive-action:focus-visible { outline: 2px solid #A8D3D9; outline-offset: 3px; }
 
-.festive-mark { display: block; width: 64px; height: 64px; margin: 0 auto 20px; }
+/* Text */
 .festive-eyebrow {
-  margin: 0 0 12px;
-  color: #A8D3D9;
+  margin: 0 0 10px;
+  color: #F59B5B;
+  font-family: 'Plus Jakarta Sans', 'Anuphan', sans-serif;
   font-size: 11px;
-  font-weight: 600;
-  letter-spacing: .18em;
+  font-weight: 700;
+  letter-spacing: .2em;
   text-transform: uppercase;
 }
 
@@ -75,17 +144,32 @@
   margin: 0;
   color: #FAF8F4 !important;
   font-family: 'Plus Jakarta Sans', 'Anuphan', sans-serif;
-  font-size: clamp(27px, 6vw, 38px);
+  font-size: clamp(27px, 6vw, 36px);
   font-weight: 600;
-  line-height: 1.25;
+  line-height: 1.2;
 }
 
 .festive-title span { display: block; color: #A8D3D9; }
-.festive-rule { width: 48px; height: 1px; margin: 24px auto; background: #5E9AA5; }
-.festive-thai { margin: 0 0 12px; font-size: 17px; line-height: 1.75; }
-.festive-english { margin: 0; color: rgba(250, 248, 244, .82); font-size: 14px; line-height: 1.7; }
+
+.festive-rule {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 20px auto;
+  color: #F59B5B;
+  font-size: 10px;
+}
+
+.festive-rule::before,
+.festive-rule::after { content: ''; width: 40px; height: 1px; background: #5E9AA5; }
+
+.festive-thai { margin: 0 0 10px; font-size: 17px; line-height: 1.7; }
+.festive-thai .nw { white-space: nowrap; }
+.festive-english { margin: 0; color: rgba(250, 248, 244, .8); font-size: 14px; line-height: 1.7; }
+
 .festive-signature {
-  margin: 24px 0 0;
+  margin: 22px 0 0;
   color: #A8D3D9;
   font-family: 'Plus Jakarta Sans', 'Anuphan', sans-serif;
   font-size: 12px;
@@ -95,21 +179,30 @@
 
 .festive-action {
   min-height: 44px;
-  margin-top: 28px;
-  padding: 10px 28px;
+  margin-top: 24px;
+  padding: 10px 30px;
   border: 0;
   border-radius: 999px;
-  background: #FAF8F4;
-  color: #08404B;
+  background: #DD6326;
+  color: #FFFFFF;
   font: 600 14px/1.5 'Anuphan', sans-serif;
   cursor: pointer;
+  box-shadow: 0 8px 22px rgba(221, 99, 38, .35);
 }
 
-.festive-action:hover { background: #A8D3D9; }
+.festive-action:hover { background: #C25219; }
 
 @media (max-width: 480px) {
-  .festive-card { padding: 46px 24px 32px; }
-  .festive-mark { width: 56px; height: 56px; margin-bottom: 16px; }
+  .festive-card { padding: 0 22px 28px; }
+  .festive-ornament { width: 112px; }
+  .festive-ornament-ball { width: 112px; height: 112px; }
+  .festive-ornament-ball img { width: 96px; height: 96px; }
   .festive-thai { font-size: 15px; }
   .festive-english { font-size: 13px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .festive-snow { display: none; }
+  .festive-ornament,
+  .festive-lights .bulb { animation: none; }
 }
